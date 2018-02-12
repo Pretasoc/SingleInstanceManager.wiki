@@ -30,8 +30,6 @@ In an WPF project use this snipped
 public class Application : App
 {
     static readonly Guid AppGuid = new Guid(/*Your guid goes here*/);
-    // used to synchronize application initializion
-    private readonly ManualResetEventSlim started = new ManualResetEventSlim(false);
 
     // the instance of the single application manager
     private SingleInstanceManager.SingleInstanceManager manager;
